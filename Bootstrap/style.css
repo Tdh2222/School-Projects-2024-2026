@@ -1,0 +1,45 @@
+.header{
+    padding:0px;
+}
+
+.bg-sidenav{
+    background-color: #3F6B90;
+}
+
+.nav-link {
+    color:#D9E4EE;
+}
+
+.nav-link:hover {
+    color:#CCCCCC;
+}
+
+main{
+    background-color: #FDFFFE;
+}
+.carousel-indicators {
+    display: inline-block;
+}
+
+.red {
+    background-color: #f9aa8f;
+}
+
+.green {
+    background-color: #9bd3ae;
+}
+
+.blue {
+    background-color: #aae0fa;
+}
+
+.imageDiv {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.imageNavText, .returnToTop {
+    width: 100%;
+}

@@ -1,0 +1,93 @@
+.heading {
+    background-image: url(images/Headingforfivepage.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    height: 500px;
+    width: 1800px;
+    padding-bottom: -900px;
+    top: 0px;
+    margin: 0 auto;
+    transform: scale(0.8, 0.9);
+    border: 1px solid black;
+}
+
+.backroundcolor {
+    background-color: #35ad92;
+}
+
+body {
+    border: 1px solid black;
+}
+
+.sidebar {
+    border: black 5px solid;
+    height: 869px;
+    width: 300px;
+    float: right;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+nav {
+    text-align: center;
+    margin-left: 0px;
+    margin: auto;
+    text-align: center;
+    letter-spacing: 5px;
+    display: inline-block;
+    font-size: 16px;
+    padding-left: 100px;
+}
+
+nav a{
+    padding: 20px;
+    border: black;
+    background-color: rgb(17, 128, 255);
+    color: #35ad92;
+    font-weight: bold;
+    border-left: #0d10f7 solid 7px;
+    border-bottom: #0d10f7 solid 4px;
+    border-radius: 40%;
+}
+
+.footer {
+    border: black 5px solid;
+    width: 1829px;
+    height: 300px;
+}
+
+.greentable {
+    background-color: green;
+}
+
+.whitetable {
+    background-color: white;
+}
+
+.bluetable {
+    background-color: rgb(33, 158, 241);
+}
+
+.sonicimage {
+    float: right;
+}
+
+.hatedimage {
+    float: right;
+}
+
+.homeimage {
+    float: right;
+}
+
+.schedule {
+    width: 45%;
+    height: 70%;
+    border: black 5px solid; 
+    padding: 10px;
+}
+
+.headings {
+    font-weight: bold;
+}
+
