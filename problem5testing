@@ -1,0 +1,16 @@
+#problem 5. you inputs number, computer tries to guess it. program doesnt take input for a higher or lower guess yet.
+import random
+prob5Num = eval(input("pick a number between 1 and 100: "))
+prob5RandNum = (random.randint(1,100))
+print("I guessed", prob5RandNum, ". is should my guess be higher, lower, or correct? H for higher, L for lower, C for correct: ")
+prob5NumGuess = input()
+while prob5Num >= 1 or prob5Num <= 100:
+   if prob5NumGuess == "H":
+      prob5NumGuess = (random.randint(prob5RandNum, 100))
+      prob5numGuess = input("I guessed ", prob5NumGuess, "higher, lower, or correct?: ")
+   if prob5NumGuess == "L":
+      prob5NumGuess = (random.randint(1, prob5RandNum))
+      prob5numGuess = input("I guessed ", prob5NumGuess, "higher, lower, or correct?: ")
+   if prob5NumGuess == "C":
+      print("hooray! I guessed your number!")
+      break

@@ -1,0 +1,55 @@
+########################################
+#Name: Tristan Hynes                   #
+#Date: 9/17/24 Unit 1 Turtle Graphics  #
+#                                      #
+########################################
+
+import turtle
+
+window = turtle.getscreen()
+
+myTurtle = turtle.Turtle()
+#myTurtle is going to make a 3D box!
+myTurtle.forward(200)
+myTurtle.left(90)
+myTurtle.forward(100)
+myTurtle.left(90)
+myTurtle.forward(200)
+myTurtle.left(90)
+myTurtle.forward(100)
+myTurtle.left(90)
+myTurtle.penup()
+myTurtle.goto(50, 50)
+myTurtle.pendown()
+myTurtle.forward(200)
+myTurtle.left(90)
+myTurtle.forward(100)
+myTurtle.left(90)
+myTurtle.forward(200)
+myTurtle.left(90)
+myTurtle.forward(100)
+myTurtle.left(90)
+myTurtle.penup()
+myTurtle.goto(0, 100)
+myTurtle.pendown()
+myTurtle.left(45)
+myTurtle.forward(70)
+myTurtle.right(45)
+myTurtle.forward(200)
+myTurtle.penup()
+myTurtle.home()
+myTurtle.pendown()
+myTurtle.left(45)
+myTurtle.forward(72)
+myTurtle.right(45)
+myTurtle.forward(200)
+myTurtle.right(135)
+myTurtle.forward(75)
+myTurtle.penup()
+myTurtle.home()
+myTurtle.goto(250, 150)
+myTurtle.pendown()
+myTurtle.right(135)
+myTurtle.forward(72)
+myTurtle.penup()
+myTurtle.home()
